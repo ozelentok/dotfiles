@@ -18,9 +18,12 @@ if [ -n "${VTE_VERSION}" ]; then
   exit 0
 fi
 
-if [ $# -gt 0 ]; then
-  encoded=$(printf '%s' "$*" | base64 | tr -d '\n')
-else
-  encoded=$(base64 | tr -d '\n')
-fi
-exec printf '\033]52;c;%s\a' "${encoded}" > /dev/tty
+{
+  printf '\033]52;c;'
+  if [ $# -gt 0 ]; then
+    printf '%s' "$*" | base64 | tr -d '\n'
+  else
+    base64 | tr -d '\n'
+  fi
+  printf '\a'
+} > /dev/tty
