@@ -431,6 +431,30 @@
   /* Change player side buttons insensitive */
 }
 
+.widget-calendar {
+  padding: 6px;
+  margin: 8px;
+}
+
+.widget-calendar .calendar-container .day-label {
+  margin-bottom: 0;
+}
+
+.widget-calendar .calendar-container .date-label {
+  opacity: 1;
+  margin-bottom: 0;
+}
+
+.widget-calendar .calendar-container calendar {
+  background: rgba(0, 0, 0, 0.9);
+  padding: 4px;
+  font-size: 1rem;
+}
+
+.widget-calendar .calendar-container calendar grid .day-name {
+  margin: 6px 0 6px 0;
+}
+
 /* Volume widget */
 :root {
   --widget-volume-row-icon-size: 24px;

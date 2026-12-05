@@ -23,7 +23,8 @@
     "mpris",
     "volume",
     "backlight",
-    "inhibitors"
+    "inhibitors",
+    "calendar"
   ],
   "widget-config": {
     "volume": {
