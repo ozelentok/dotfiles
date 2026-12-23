@@ -31,7 +31,6 @@ return {
       vim.lsp.enable({
         'lua_ls',
         'clangd',
-        'pyright',
         'pyrefly',
         'ruff',
         'eslint',
@@ -61,7 +60,6 @@ return {
 
       return {
         sources = {
-          null_ls.builtins.diagnostics.sqlfluff.with({ extra_args = { '--dialect', 'sqlite' } }),
           null_ls.builtins.diagnostics.trail_space,
           null_ls.builtins.diagnostics.yamllint,
           null_ls.builtins.formatting.isort,

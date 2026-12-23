@@ -329,7 +329,6 @@ class Installer:
                     "ruff",
                     "tidy",
                     "python-isort",
-                    "pyright",
                     "clang",
                     "rust",
                     "nodejs",
@@ -337,9 +336,7 @@ class Installer:
                     "eslint",
                     "lua-language-server",
                     "bash-language-server",
-                    "arduino-language-server",
                     "yamllint",
-                    "sqlfluff",
                 ]
             )
         if self._wayland:
