@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<doublecmd DCVersion="1.1.24 gamma" ConfigVersion="15">
+<doublecmd DCVersion="1.2.13 gamma" ConfigVersion="18">
   <Configuration Save="True" SortOrder="0" TreeType="0">
     <FolderTabs Save="True"/>
   </Configuration>
@@ -334,11 +334,11 @@
     <ShowCurDirTitleBar>False</ShowCurDirTitleBar>
     <ActiveRight>False</ActiveRight>
     <RunInTerminalStayOpenCmd>kitty</RunInTerminalStayOpenCmd>
-    <RunInTerminalStayOpenParams>-d %D -- {command}</RunInTerminalStayOpenParams>
+    <RunInTerminalStayOpenParams>--hold sh -c {command}</RunInTerminalStayOpenParams>
     <RunInTerminalCloseCmd>kitty</RunInTerminalCloseCmd>
-    <RunInTerminalCloseParams>-d %D -- {command}</RunInTerminalCloseParams>
+    <RunInTerminalCloseParams>sh -c {command}</RunInTerminalCloseParams>
     <JustRunTerminal>kitty</JustRunTerminal>
-    <JustRunTermParams>-d %D</JustRunTermParams>
+    <JustRunTermParams/>
     <OnlyOneAppInstance>False</OnlyOneAppInstance>
     <LynxLike>True</LynxLike>
     <FileSizeFormat>0</FileSizeFormat>
